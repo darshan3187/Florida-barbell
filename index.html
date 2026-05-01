@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Florida Barbell - Family-owned powerlifting gym in Tarpon Springs, FL. Open 24/7 for members. Old-school training environment with premium equipment. Join our community today." />
+    <meta name="keywords" content="gym, powerlifting, weightlifting, fitness, Tarpon Springs FL, barbell training, 24/7 gym" />
+    <meta name="theme-color" content="#f97316" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Florida Barbell" />
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.floridabarbellgym.com/" />
+    <meta property="og:title" content="Florida Barbell - Powerlifting Gym in Tarpon Springs" />
+    <meta property="og:description" content="Family-owned powerlifting gym. 24/7 access, premium equipment, real community. Train hard. Build strong." />
+    <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=630&fit=crop" />
+    
+    <!-- Twitter Card -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.floridabarbellgym.com/" />
+    <meta property="twitter:title" content="Florida Barbell - Powerlifting Gym" />
+    <meta property="twitter:description" content="Train hard. Build strong. Join the family at Florida Barbell." />
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&h=630&fit=crop" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.floridabarbellgym.com/" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect fill='%23000' width='100' height='100'/><circle cx='50' cy='50' r='40' fill='%23f97316'/></svg>" />
+    
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@700;800;900&family=Playfair+Display:wght@700;800;900&display=swap');
+      
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body { 
+        font-family: 'Inter', system-ui, sans-serif; 
+        background-color: #000000; 
+        color: #ffffff;
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      
+      /* Premium grain texture overlay */
+      .grain-overlay {
+        position: absolute;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' seed='2' /%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23noiseFilter)' opacity='0.03'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1;
+        mix-blend-mode: overlay;
+      }
+      
+      /* Decorative divider line - Premium gradient */
+      .section-divider {
+        height: 1px;
+        background: linear-gradient(90deg, transparent 0%, rgba(249, 115, 22, 0.2) 20%, rgba(249, 115, 22, 0.4) 50%, rgba(249, 115, 22, 0.2) 80%, transparent 100%);
+        margin: 0;
+        box-shadow: 0 0 20px rgba(249, 115, 22, 0.1);
+      }
+    </style>
+    
+    <!-- Schema.org LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "LocalBusiness",
+      "name": "Florida Barbell",
+      "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200",
+      "description": "Family-owned and operated powerlifting gym in Tarpon Springs, Florida. 24/7 access for members.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "805 Live Oak St",
+        "addressLocality": "Tarpon Springs",
+        "addressRegion": "FL",
+        "postalCode": "34689",
+        "addressCountry": "US"
+      },
+      "telephone": "+1-727-776-0542",
+      "url": "https://www.floridabarbellgym.com/",
+      "priceRange": "$5-$35",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "@value": "5",
+        "ratingCount": "50"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "00:00",
+        "closes": "23:59"
+      }
+    }
+    </script>
+
+    <title>Florida Barbell - 24/7 Powerlifting Gym in Tarpon Springs, FL</title>
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
