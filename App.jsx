@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Menu, X, Phone, MapPin, Mail, Instagram, Facebook, Dumbbell, ChevronDown, CheckCircle, Star } from 'lucide-react';
 import { motion } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
 
 export default function App() {
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -711,9 +712,7 @@ export default function App() {
                     </motion.div>
                 </div >
             </footer >
+            <Analytics />
         </div>
     );
 }
-
-
-
